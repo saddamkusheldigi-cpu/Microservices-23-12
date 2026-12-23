@@ -11,13 +11,13 @@ eureka:
     fetch-registry: true
     register-with-eureka: true
     service-url:
-      defaultZone: http://localhost:8081/eureka
+      defaultZone: http://service-discovery:8081/eureka
       
 security:
   oauth2:
     resource:
-      user-info-uri: http://localhost:8085/v1/auth
+      user-info-uri: http://auth-server:8085/v1/auth
 
 # aws configuration
-accessKeyId: your-aws-access-key
-secretAccessKey: your-aws-secret-key
+accessKeyId: minioadmin
+secretAccessKey: minioadmin

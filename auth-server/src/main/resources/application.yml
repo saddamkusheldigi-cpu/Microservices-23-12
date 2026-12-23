@@ -5,7 +5,7 @@ spring:
     mongodb:
       database: auth-db
       port: 27017
-      host: localhost
+      host: mongodb
 
 server:
   port: 8085
@@ -16,7 +16,7 @@ eureka:
     fetch-registry: true
     register-with-eureka: true
     service-url:
-      defaultZone: http://localhost:8081/eureka
+      defaultZone: http://service-discovery:8081/eureka
       
 app:
   client:
