@@ -28,8 +28,8 @@ zuul:
  
 s3-service:
   ribbon:
-    ReadTimeout: 3000
+    ReadTimeout: 15000
     
 product-service:
   ribbon:
-    ReadTimeout: 3000
+    ReadTimeout: 15000
