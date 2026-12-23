@@ -103,4 +103,4 @@ All requests route through the API Gateway (http://<EC2-PUBLIC-IP>:8888):
 2. Register User: POST /auth-server/v1/users
 3. Generate Access Token: POST /auth-server/oauth/token?grant_type=password&username=<user>&password=<pass> (with Basic Auth clientId:clientSecret)
 4. Create Product with Image: POST /product-service/v1/products/ (with Authorization: Bearer <token> and Base64 image payload)
-5. Verify Storage: Check GET /product-service/v1/products/ for MongoDB persistence and open MinIO Console (:9001) to verify the uploaded image inside the spring-demo-products bucket.
+5. Verify Storage: Check GET /product-service/v1/products/ for MongoDB persistence and open MinIO Console (:9001) to verify the uploaded image inside the spring-demo-products bucket..
